@@ -1,0 +1,1 @@
+First, you need to download the latest version of the MHCA program. Then unzip the folder. Simple and not hard at all.
