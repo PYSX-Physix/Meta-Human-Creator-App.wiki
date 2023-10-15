@@ -1,0 +1,1 @@
+This part is like signing into a game or app using. The only thing is that it's required to sign in with an Epic Games account none of the other methods work on this application. So all you need to do is sign in like normal. If you 2FA it's no difference either use your preferred method to use 2FA to sign in and all set. Enjoy using the Meta-Human Creator App.
