@@ -1,1 +1,1 @@
-Welcome to the Meta-Human-Creator-App wiki! This is the place to figure out how to install Meta-Human Creator App. This is built by using the Unreal Editor so yeah there is not much if you use any leaking programs. NOW LETS GET STARTED!!!
+Welcome to the MHCA Wiki. This wiki will help you get up and running with the Meta-Human Creator App.
